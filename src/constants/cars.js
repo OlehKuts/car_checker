@@ -430,8 +430,8 @@ export const cars = [
   },
   {
     section: 7,
-    brand: "Peugeot",
-    carNumber: "ВО9396ЕК",
+    brand: "Skoda",
+    carNumber: "ВО2932НЕ",
     color: "black",
     type: "hatchback",
     fee: 3000,
