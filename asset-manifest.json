@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/car_checker/static/css/main.11f8fb01.css",
-    "main.js": "/car_checker/static/js/main.71c91124.js",
+    "main.js": "/car_checker/static/js/main.6e61759d.js",
     "index.html": "/car_checker/index.html",
     "main.11f8fb01.css.map": "/car_checker/static/css/main.11f8fb01.css.map",
-    "main.71c91124.js.map": "/car_checker/static/js/main.71c91124.js.map"
+    "main.6e61759d.js.map": "/car_checker/static/js/main.6e61759d.js.map"
   },
   "entrypoints": [
     "static/css/main.11f8fb01.css",
-    "static/js/main.71c91124.js"
+    "static/js/main.6e61759d.js"
   ]
 }
